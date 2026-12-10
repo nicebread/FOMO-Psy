@@ -1,3 +1,9 @@
+## MathModeling Step 6:
+
+Return a data.frame that can be cbind'ed to the original df. (Instead of list)
+
+
+
 ## Transferrable Skills
 
 Will you ever formalize a psych theory after writing your report?
@@ -13,21 +19,6 @@ So what is the value of what you learned?
 In intro2 noch einbauen: Falsification.jpeg
 
 ## Add Theory Compression Idea
-
-
-## Intermediate Discussion: how can LLMs meaningfully support theory development?
-
-Erste Versuche zur Formalisierung mit LLMs allein gibt es übrigens auch schon: https://arxiv.org/abs/2502.00879
-
-Pro:
-
-- Use LLMs to detect jingle jangle fallacies (cf. Wulf & Mata paper)
-- Use LLMs as reviewers: Give them both the original narrative theory and your VAST / formalization and ask them to check for congruency
-- Help to arrive faster at formulas that implement the functional relationships that you envision.
-
-Con:
-
-- Use LLMs as a blackbox to transform "a bunch of PDFs" to a formal model. For *understanding* a theory (and to make it explanatory), *you* need to understand it.
 
 
 ## Julia Ideen

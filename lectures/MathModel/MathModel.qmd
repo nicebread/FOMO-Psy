@@ -1064,11 +1064,20 @@ For simulations, it is good to know some basic distributions. Here are three int
 - The [Probability Distribution Explorer](https://distribution-explorer.github.io/index.html) by Justin Bois
 - [Interactive collection of distributions](https://richarddmorey.github.io/stat-distributions-js/) by Richard Morey
 
-## A note on interindividually varying function parameters
+## A note on interindividually varying function parameters 1
 
-When we visually plotted and explored our atomic functions before, we tried out different parameter settings. When we simulate a concrete virtual sample, we need to fix them to one specific value or assign random values to them for each participant (e.g., if the treatment effect is different for each person).
+When we visually plotted and explored our atomic functions before, we tried out different parameter settings. When we simulate a concrete virtual sample, we need to fix them to one specific value *or* assign random values to them for each participant (e.g., if the treatment effect is different for each person).
 
 If you do the latter, add the parameters as additional random observed variables to your data frame.
+
+## A note on interindividually varying function parameters 2
+
+Parameters in functions can be seen as auxiliary assumptions, that are necessary to achieve a computable implementation of the formalized theory.
+
+Alternatively, any parameter in a function can be "elevated" into the core of the theory by adding it into the VAST display (and accompanying tables). Then it is fixed, and it is not the decision of each individual modeler how to fill the gap.
+
+Then it is also clear that this variable needs to added to your simulated data set.
+
 
 
 ## {{< fa people-group size=2x >}} Group work (15 min.):<br>Add observed variables

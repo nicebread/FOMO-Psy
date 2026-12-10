@@ -10,7 +10,7 @@ description: Super-function "Psi" + simulated experiments
 | ------------------------------------------------------------------- | -------- | -------------------------------------------------------- |
 | Homework wrapup: Productive Explanations                            | 20       |                                                          |
 | Formalization: **Mathematical Models** Simulations                  | 60       | [Slides](../lectures/MathModel/MathModel.qmd), Steps 5+6 |
-| Group work: Create super-function + plot for individual functions   | 40       |                                                          |
+| Group work: Create super-function + plot for individual functions   | 40       | Goal: Have a full script that can simulate a study       |
 | Homework: Think about candidate theories for your own formalization |          |                                                          |
 : {.striped}
 

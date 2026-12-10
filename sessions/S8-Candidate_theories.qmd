@@ -6,15 +6,17 @@ description: We have a presentation and initial discussion of candidate theories
 
 ::: {.callout-note collapse="true" title="Instructor notes"}
 - Bring 5-6 flip chart sheets and pens
+- Guiding questions for decisions:
+  - If the "theory proposer" is a (Post)Doc: Will s/he be an active part of the modeling group?
 :::
 
 ## Overview
 
-| Topic                                                       | Duration           | Notes |
-| ----------------------------------------------------------- | ------------------ | ----- |
-| Overview: The second half of the course                     | 10                 |       |
-| Students propose theories for Part 2                        | 15 for each theory |       |
-| World Café/Group Formation                                  | 90                 |       |
+| Topic                                                     | Duration           | Notes |
+| --------------------------------------------------------- | ------------------ | ----- |
+| Overview: The second half of the course                   | 10                 |       |
+| Students propose theories for Part 2                      | 15 for each theory |       |
+| World Café/Group Formation                                | 90                 |       |
 | Homework: Read paper for new theory & start Element Table |                    |       |
 : {.striped}
 
@@ -54,36 +56,41 @@ Maybe students need some room to discuss their choice with their friends, etc. L
 
 (Reminder, we covered these two prototypical formalization styles in the lecture ["Applying VAST to an existing theory"](../lectures/VAST/VAST_Application.qmd).)
 
-**Narrative Theory Reconstruction (NTR)**: 
+Narrative Theory Reconstruction (NTR) vs. Theory Construction Methodology (TCM).
 
-- *Starting point*: The existing verbal theory.
-- *Main tasks*: Read and understand the narrative theory, then formalize it. Check whether a simulation can produce the target phenomenon.
-- *Of only minor importance*: Whether the phenomenon is actually robust.
+I suggest to do a **Mixture Model**: Be inspired by a existing theory, but substantially reduce/extend/change it. Focus on a limited set of robust phenomena that the theory should explain.
 
-**Theory Construction Methodology (TCM)**: 
-
-- *Starting point*: A robust phenomenon.
-- *Main tasks*: 
-  - Understand the phenomenon (its robustness, evidence, moderating conditions, operationalizations; search for meta-analyses). 
-  - Invent a new theory that can explain the phenomenon, or use an established theory from another domain and make necessary adjustments (could be within psychology, but also from completely different disciplines).
-  - Check whether a formal model of your theory produces the phenomenon. 
-- *Of only minor importance*: Any existing theory that aims to explain the phenomenon. You might compare your own formal model to existing theories later.
-
-**Mixture Model**: 
-
-Be inspired by a existing theory, but substantially reduce/extend/change it. 
-Focus on a limited set of robust phenomena that the theory should explain.
+Otherwise it will be hard to arrive at a working implementation.
 
 
-<div class="table-grid">
-| Formalization Style / Theory          | PhD A | PhD B | Any other C | ... |
-| ------------------------------------- | ----- | ----- | ----------- | --- |
-| Narrative Theory Reconstruction (NTR) |       |       |             |     |
-| Theory Construction Methodology (TCM) |       |       |             |     |
-| Mixture Model                         |       |       |             |     |
-</div>
+## Homework (individually)
 
-## Homework
-
-1. Read the central literature for your theory
+1. Read the central literature for your theory (individual)
 2. Create a new Google doc (or other collaborative document) with an empty Element Table. Optionally start populating the table while reading (will be continued in person in the next session).
+
+
+<!-- 
+
+names <– c("Otto", "Jane", "Josef", "Natalia", "Sky", "Clara", "Kaito", "Tobi", "Joanna", "Nensy", "Tizian")
+
+latin_square <- function() {
+  x <- sample(LETTERS[1:5])
+  m <- t(sapply(0:4, function(i) x[(0:4 + i) %% 5 + 1]))
+  m[sample(5), sample(5)]
+}
+
+mat <- rbind(latin_square(), 
+             latin_square(), 
+             sample(LETTERS[1:5]))  # an 11th row: Add a randomized order.
+
+mat <- mat[sample(length(names)), ]
+
+mat
+
+df = data.frame(
+  names = names,
+  order = mat
+)
+
+df
+ -->

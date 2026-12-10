@@ -13,8 +13,8 @@ description: Groups start working on their own formalization projects, setting u
 | Topic                                                                             | Duration | Notes                                                        |
 | --------------------------------------------------------------------------------- | -------- | ------------------------------------------------------------ |
 | Best (technical) practices in theory development: CFF + semver + folder structure | 60       | Lecture IT-Tools [Slides](../lectures/it-tools/it-tools.qmd) |
-| Prepare a new repository in each group                                            | 25       | [Formalization Steps](/formalization_steps.qmd) 1 & 2        |
-| Group work: Create your VAST                                                      | 120      | [Formalization Steps](/formalization_steps.qmd) 3 - 6        |
+| Prepare a new repository in each group                                            | 25       | [Formalization Step](/formalization_steps.qmd) 0    |
+| Group work: Create your VAST                                                      | 120      | [Formalization Steps](/formalization_steps.qmd) 1 - 5        |
 |                                                                                   |          |                                                              |
 : {.striped}
 
@@ -41,9 +41,14 @@ Each group should set up their technical infrastructure - from now on, you start
 
 ## Homework 2
 
-For next week, prepare an(informal) presentation of your VAST:
+For next week, prepare an (informal) presentation of your VAST:
 
 - Show and guide through your VAST display
-- Explain your scope (importantly: What is *not* included?)
+- Explain your scope (importantly: What is *not* included?). There are three "scopes":
+  - **Source scope**: The texts the formalization is based on.
+  - **Model content**: Which phenomena, mechanisms and constructs do you keep?
+  - **Domain of application**: The situations in which the model claims validity, listed as so-called **scope conditions** (SC). Outside them the model says nothing, so data from there are irrelevant rather than counter-evidence. For example, our Bystander Model could have the scope condition "SC-1: Applies to critical situations". Then this model makes no claim about any non-critial situation.
 - Explain your robust phenomenon - What is the explanatory target of your theory?
 - Open questions / Challenges you encountered
+
+<!-- TODO: Also show the three scope conditions somewhere else? -->

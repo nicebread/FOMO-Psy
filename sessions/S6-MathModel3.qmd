@@ -127,7 +127,7 @@ Read: Van Dongen et al. (2024). Productive explanation: A framework for evaluati
   <!-- - **Answer:** "The fact that the theory is purely verbal in character makes it hard to evaluate what exactly is implied by the theory. As a result, it is difficult to assess whether the theory indeed explains a certain phenomenon." (Page 2) -->
 
 - **Question 6:** What criteria are suggested for evaluating the *quality* of explanations in the productive explanation framework?
-  <!-- - **Answer:** "The first criterion, precision, refers to the strength of the theoretical anchor between verbal theory and formal model. The second criterion is robustness: it specifies to what extent the formal models consistent with the verbal theory produce the phenomenon. Finally, empirical relevance captures to what extent the theory is necessary for the explanation of the phenomenon." (Page 9) -->
+  <!-- - **Answer:** "The first criterion, **precision**, refers to the strength of the theoretical anchor between verbal theory and formal model. The second criterion is **robustness**: it specifies to what extent the formal models consistent with the verbal theory produce the phenomenon. Finally, empirical relevance captures to what extent the theory is necessary for the explanation of the phenomenon. (cf. Occams Razor)" (Page 9) -->
 
 - **Question 7:** Does Model 3 of the Regulatory Resource Theory explain the ego-depletion effect?
 

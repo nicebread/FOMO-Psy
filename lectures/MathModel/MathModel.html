@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-1895d770650154722f7722018adbf507.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -343,7 +343,8 @@ window.Quarto = {
   <li><a href="#beta-distribution-respects-the-01-boundaries" id="toc-beta-distribution-respects-the-01-boundaries" class="nav-link" data-scroll-target="#beta-distribution-respects-the-01-boundaries">beta distribution respects the [0;1] boundaries</a></li>
   </ul></li>
   <li><a href="#tool-the-distribution-zoo" id="toc-tool-the-distribution-zoo" class="nav-link" data-scroll-target="#tool-the-distribution-zoo">Tool: The Distribution Zoo</a></li>
-  <li><a href="#a-note-on-interindividually-varying-function-parameters" id="toc-a-note-on-interindividually-varying-function-parameters" class="nav-link" data-scroll-target="#a-note-on-interindividually-varying-function-parameters">A note on interindividually varying function parameters</a></li>
+  <li><a href="#a-note-on-interindividually-varying-function-parameters-1" id="toc-a-note-on-interindividually-varying-function-parameters-1" class="nav-link" data-scroll-target="#a-note-on-interindividually-varying-function-parameters-1">A note on interindividually varying function parameters 1</a></li>
+  <li><a href="#a-note-on-interindividually-varying-function-parameters-2" id="toc-a-note-on-interindividually-varying-function-parameters-2" class="nav-link" data-scroll-target="#a-note-on-interindividually-varying-function-parameters-2">A note on interindividually varying function parameters 2</a></li>
   <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3278203e7d7d-group-work-15-min.-add-observed-variables" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3278203e7d7d-group-work-15-min.-add-observed-variables" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3278203e7d7d-group-work-15-min.-add-observed-variables"><i class="fa-solid fa-people-group fa-2x" aria-label="people-group"></i> Group work (15 min.):<br>Add observed variables</a></li>
   <li><a href="#step-6-simulate-a-full-data-set-4" id="toc-step-6-simulate-a-full-data-set-4" class="nav-link" data-scroll-target="#step-6-simulate-a-full-data-set-4">Step 6: Simulate a full data set</a>
   <ul class="collapse">
@@ -1483,18 +1484,18 @@ Note
 <span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(df)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   pID valence speed age extra
-1    1     pos  slow  20  -0.2
-2    2     pos  slow  24   0.2
-3    3     pos  slow  25   1.3
-4    1     neg  slow  28  -0.6
-5    2     neg  slow  26  -0.8
-6    3     neg  slow  21  -0.7
-7    1     pos  fast  23  -1.0
-8    2     pos  fast  30   1.6
-9    3     pos  fast  21   0.8
-10   1     neg  fast  28   0.9
-11   2     neg  fast  22  -2.1
-12   3     neg  fast  27  -1.3</code></pre>
+1    1     pos  slow  25   0.3
+2    2     pos  slow  30   0.7
+3    3     pos  slow  26   1.2
+4    1     neg  slow  37   0.9
+5    2     neg  slow  30  -1.8
+6    3     neg  slow  25  -0.1
+7    1     pos  fast  35   0.5
+8    2     pos  fast  21   0.9
+9    3     pos  fast  30   0.0
+10   1     neg  fast  31  -0.9
+11   2     neg  fast  31  -1.9
+12   3     neg  fast  27  -0.2</code></pre>
 </div>
 </div>
 </section>
@@ -1593,10 +1594,16 @@ Note
 <li><a href="https://richarddmorey.github.io/stat-distributions-js/">Interactive collection of distributions</a> by Richard Morey</li>
 </ul>
 </section>
-<section id="a-note-on-interindividually-varying-function-parameters" class="level2">
-<h2 class="anchored" data-anchor-id="a-note-on-interindividually-varying-function-parameters">A note on interindividually varying function parameters</h2>
-<p>When we visually plotted and explored our atomic functions before, we tried out different parameter settings. When we simulate a concrete virtual sample, we need to fix them to one specific value or assign random values to them for each participant (e.g., if the treatment effect is different for each person).</p>
+<section id="a-note-on-interindividually-varying-function-parameters-1" class="level2">
+<h2 class="anchored" data-anchor-id="a-note-on-interindividually-varying-function-parameters-1">A note on interindividually varying function parameters 1</h2>
+<p>When we visually plotted and explored our atomic functions before, we tried out different parameter settings. When we simulate a concrete virtual sample, we need to fix them to one specific value <em>or</em> assign random values to them for each participant (e.g., if the treatment effect is different for each person).</p>
 <p>If you do the latter, add the parameters as additional random observed variables to your data frame.</p>
+</section>
+<section id="a-note-on-interindividually-varying-function-parameters-2" class="level2">
+<h2 class="anchored" data-anchor-id="a-note-on-interindividually-varying-function-parameters-2">A note on interindividually varying function parameters 2</h2>
+<p>Parameters in functions can be seen as auxiliary assumptions, that are necessary to achieve a computable implementation of the formalized theory.</p>
+<p>Alternatively, any parameter in a function can be “elevated” into the core of the theory by adding it into the VAST display (and accompanying tables). Then it is fixed, and it is not the decision of each individual modeler how to fill the gap.</p>
+<p>Then it is also clear that this variable needs to added to your simulated data set.</p>
 </section>
 <section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3278203e7d7d-group-work-15-min.-add-observed-variables" class="level2">
 <h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3278203e7d7d-group-work-15-min.-add-observed-variables"><i class="fa-solid fa-people-group fa-2x" aria-label="people-group"></i> Group work (15 min.):<br>Add observed variables</h2>
@@ -1644,18 +1651,18 @@ Note
 <div class="cell" data-layout-align="center">
 <div class="cell-output cell-output-stdout">
 <pre><code>   pID valence speed age extra    y
-1    1     pos  slow  20  -0.2  9.6
-2    2     pos  slow  24   0.2 11.8
-3    3     pos  slow  25   1.3  5.8
-4    1     neg  slow  28  -0.6  8.4
-5    2     neg  slow  26  -0.8 10.8
-6    3     neg  slow  21  -0.7 10.4
-7    1     pos  fast  23  -1.0 10.7
-8    2     pos  fast  30   1.6 11.2
-9    3     pos  fast  21   0.8  9.0
-10   1     neg  fast  28   0.9 11.2
-11   2     neg  fast  22  -2.1 13.6
-12   3     neg  fast  27  -1.3  9.1</code></pre>
+1    1     pos  slow  25   0.3  8.0
+2    2     pos  slow  30   0.7 10.7
+3    3     pos  slow  26   1.2  8.2
+4    1     neg  slow  37   0.9 10.7
+5    2     neg  slow  30  -1.8  8.0
+6    3     neg  slow  25  -0.1 12.1
+7    1     pos  fast  35   0.5 12.2
+8    2     pos  fast  21   0.9  8.4
+9    3     pos  fast  30   0.0  9.7
+10   1     neg  fast  31  -0.9  6.7
+11   2     neg  fast  31  -1.9  8.7
+12   3     neg  fast  27  -0.2  9.3</code></pre>
 </div>
 </div>
 </div>
@@ -1753,18 +1760,18 @@ Note
 <div class="cell" data-layout-align="center">
 <div class="cell-output cell-output-stdout">
 <pre><code>   pID valence speed age extra    y y_obs
-1    1     pos  slow  20  -0.2  9.6   8.6
-2    2     pos  slow  24   0.2 11.8  12.6
-3    3     pos  slow  25   1.3  5.8   8.0
-4    1     neg  slow  28  -0.6  8.4   7.1
-5    2     neg  slow  26  -0.8 10.8  13.0
-6    3     neg  slow  21  -0.7 10.4  11.9
-7    1     pos  fast  23  -1.0 10.7   9.1
-8    2     pos  fast  30   1.6 11.2  11.6
-9    3     pos  fast  21   0.8  9.0   6.4
-10   1     neg  fast  28   0.9 11.2  14.9
-11   2     neg  fast  22  -2.1 13.6  14.1
-12   3     neg  fast  27  -1.3  9.1   8.0</code></pre>
+1    1     pos  slow  25   0.3  8.0   7.7
+2    2     pos  slow  30   0.7 10.7   8.4
+3    3     pos  slow  26   1.2  8.2   4.1
+4    1     neg  slow  37   0.9 10.7  13.5
+5    2     neg  slow  30  -1.8  8.0   6.0
+6    3     neg  slow  25  -0.1 12.1  13.3
+7    1     pos  fast  35   0.5 12.2  11.3
+8    2     pos  fast  21   0.9  8.4  12.4
+9    3     pos  fast  30   0.0  9.7  11.5
+10   1     neg  fast  31  -0.9  6.7   8.7
+11   2     neg  fast  31  -1.9  8.7   6.3
+12   3     neg  fast  27  -0.2  9.3  10.1</code></pre>
 </div>
 </div>
 </div>

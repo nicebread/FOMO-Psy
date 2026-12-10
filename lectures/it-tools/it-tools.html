@@ -84,7 +84,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-1895d770650154722f7722018adbf507.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -205,7 +205,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#folder-structure" id="toc-folder-structure" class="nav-link" data-scroll-target="#folder-structure">Folder Structure</a>
   <ul class="collapse">
-  <li><a href="#recommended-folder-structure-for-our-formalization-projects" id="toc-recommended-folder-structure-for-our-formalization-projects" class="nav-link" data-scroll-target="#recommended-folder-structure-for-our-formalization-projects">Recommended folder structure for our formalization projects</a></li>
+  <li><a href="#recommended-folder-structure-for-our-theory-archive" id="toc-recommended-folder-structure-for-our-theory-archive" class="nav-link" data-scroll-target="#recommended-folder-structure-for-our-theory-archive">Recommended folder structure for our Theory Archive</a></li>
   </ul></li>
   <li><a href="#semantic-versioning" id="toc-semantic-versioning" class="nav-link" data-scroll-target="#semantic-versioning">Semantic Versioning</a>
   <ul class="collapse">
@@ -402,7 +402,7 @@ type: software </code></pre>
 </section>
 <section id="effect-of-a-citation.cff-file" class="level2">
 <h2 class="anchored" data-anchor-id="effect-of-a-citation.cff-file">Effect of a CITATION.cff file</h2>
-<p>Both Github and Zenodo (and probably more repositories) parse an existing <code>CITATION.cff</code> and display the citation information:</p>
+<p>ithub, Zenodo, and Zotero (and probably more repositories) parse an existing <code>CITATION.cff</code> and display the citation information:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="img/CFF_example.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="filter: drop-shadow(6px 6px 8px #555555);"></p>
@@ -428,14 +428,14 @@ type: software </code></pre>
 </section>
 <section id="folder-structure" class="level1" data-background-color="#40666e">
 <h1 data-background-color="#40666e">Folder Structure</h1>
-<section id="recommended-folder-structure-for-our-formalization-projects" class="level2">
-<h2 class="anchored" data-anchor-id="recommended-folder-structure-for-our-formalization-projects">Recommended folder structure for our formalization projects</h2>
+<section id="recommended-folder-structure-for-our-theory-archive" class="level2">
+<h2 class="anchored" data-anchor-id="recommended-folder-structure-for-our-theory-archive">Recommended folder structure for our Theory Archive</h2>
 <pre><code>.
 ├── .git (hidden git folder)
 ├── CHANGELOG.md (record changes between versions here)
 ├── CITATION.cff
-├── My_Model.Rproj (keep the .Rproj file in the top level directory)
-├── README.md (this should link to any associated Google docs, if applicable)
+├── My_Model.code-workspace (or .Rproj; keep it in the top level directory)
+├── README.md (this should link to any associated Google docs)
 ├── doc/ (all documentation)
 │   ├── VAST_display.drawio
 │   ├── VAST_display.jpg (or png or PDF: So that users can open it directly)
@@ -447,7 +447,7 @@ type: software </code></pre>
 │   │   └── dat.csv
 │   ├── plots/
 │   │   └── phenomenon1.png
-│   ├── 01-functions.R
+│   ├── 01-functions.R (numbered scripts)
 │   ├── 02-simulations.R
 │   ├── 03-analysis.R
 │   └── ...

@@ -32,4 +32,7 @@ In practice, this might lead to three different VAST displays:
 
 
 
+![](img/Formalization_journey.png){.lightbox}
+
+
 ## Merry Christmas! 🎄

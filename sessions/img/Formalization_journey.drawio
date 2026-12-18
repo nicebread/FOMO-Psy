@@ -1,0 +1,890 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="Formalization journey" id="formalization-journey">
+    <mxGraphModel dx="1026" dy="670" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1080" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="j11" value="&lt;b&gt;The Emotional Rollercoaster of Theory Formalization&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=34;fontColor=#1A1A1A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="150" y="18" width="1600" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="j12" value="A (mostly) true story, as experienced by every FOMO-Psy group so far" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=18;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="150" y="66" width="1600" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j13" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.5;strokeColor=#1A1A1A;rounded=0;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="940" as="sourcePoint" />
+            <mxPoint x="1782" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j14" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.5;strokeColor=#1A1A1A;rounded=0;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="940" as="sourcePoint" />
+            <mxPoint x="110" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j15" value="yay!" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;fontColor=#1A1A1A;align=center;verticalAlign=middle;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="25" y="196" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j16" value="ugh." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;fontColor=#1A1A1A;align=center;verticalAlign=middle;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="25" y="886.4" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j17" value="Mood" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;horizontal=0;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="52" y="421.59999999999997" width="50" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="j18" value="time &amp;rarr;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;fontColor=#1A1A1A;align=right;verticalAlign=middle;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1550" y="992" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j19" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="182" y="933" as="sourcePoint" />
+            <mxPoint x="182" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j20" value="Pick a&lt;br&gt;theory" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="102" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j21" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="406" y="933" as="sourcePoint" />
+            <mxPoint x="406" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j22" value="First&lt;br&gt;VAST" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="326" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j23" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="646" y="933" as="sourcePoint" />
+            <mxPoint x="646" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j24" value="Variable &amp;amp;&lt;br&gt;Relationship Tables" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="566" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j25" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="933" as="sourcePoint" />
+            <mxPoint x="950" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j26" value="Own the&lt;br&gt;theory" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="870" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j27" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="933" as="sourcePoint" />
+            <mxPoint x="1158" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j28" value="Program&lt;br&gt;psi()" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1078" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j29" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="933" as="sourcePoint" />
+            <mxPoint x="1286" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j30" value="Debug" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1206" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j31" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="933" as="sourcePoint" />
+            <mxPoint x="1430" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j32" value="Simulate" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j33" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="933" as="sourcePoint" />
+            <mxPoint x="1558" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j34" value="Power&lt;br&gt;analysis" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1478" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j35" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="933" as="sourcePoint" />
+            <mxPoint x="1718" y="947" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j36" value="Release" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1638" y="950" width="160" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="j37" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=5;strokeColor=#D6336C;rounded=0;curved=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="479" as="sourcePoint" />
+            <mxPoint x="1718" y="460.1" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="160.9" y="472.9" />
+              <mxPoint x="176.2" y="464.2" />
+              <mxPoint x="194.2" y="454.2" />
+              <mxPoint x="212.7" y="444" />
+              <mxPoint x="230" y="434.9" />
+              <mxPoint x="245.7" y="426.8" />
+              <mxPoint x="261.2" y="419" />
+              <mxPoint x="276.8" y="411.5" />
+              <mxPoint x="293" y="404.2" />
+              <mxPoint x="310" y="397.1" />
+              <mxPoint x="328.7" y="389.6" />
+              <mxPoint x="348.8" y="381.6" />
+              <mxPoint x="369.1" y="374.3" />
+              <mxPoint x="388.6" y="368.6" />
+              <mxPoint x="406" y="365.6" />
+              <mxPoint x="420.8" y="365.1" />
+              <mxPoint x="433.9" y="366.5" />
+              <mxPoint x="445.9" y="370" />
+              <mxPoint x="457.7" y="375.9" />
+              <mxPoint x="470" y="384.5" />
+              <mxPoint x="482.8" y="396.1" />
+              <mxPoint x="495.6" y="410.6" />
+              <mxPoint x="508.4" y="427.4" />
+              <mxPoint x="521.2" y="446.2" />
+              <mxPoint x="534" y="466.4" />
+              <mxPoint x="546.8" y="489" />
+              <mxPoint x="559.6" y="514.2" />
+              <mxPoint x="572.4" y="540.8" />
+              <mxPoint x="585.2" y="567.3" />
+              <mxPoint x="598" y="592.4" />
+              <mxPoint x="610.8" y="616.4" />
+              <mxPoint x="623.6" y="640.2" />
+              <mxPoint x="636.4" y="663.3" />
+              <mxPoint x="649.2" y="685.3" />
+              <mxPoint x="662" y="705.8" />
+              <mxPoint x="675.1" y="724.9" />
+              <mxPoint x="688.4" y="742.9" />
+              <mxPoint x="701.6" y="759.6" />
+              <mxPoint x="714.2" y="774.6" />
+              <mxPoint x="726" y="787.7" />
+              <mxPoint x="736.6" y="798.5" />
+              <mxPoint x="746.4" y="807.2" />
+              <mxPoint x="755.6" y="814.3" />
+              <mxPoint x="764.7" y="820.3" />
+              <mxPoint x="774" y="825.5" />
+              <mxPoint x="783.6" y="830.4" />
+              <mxPoint x="793.2" y="834.8" />
+              <mxPoint x="802.8" y="837.9" />
+              <mxPoint x="812.4" y="839.2" />
+              <mxPoint x="822" y="838.1" />
+              <mxPoint x="832.8" y="834" />
+              <mxPoint x="844.7" y="827.2" />
+              <mxPoint x="856" y="818.7" />
+              <mxPoint x="865" y="809.5" />
+              <mxPoint x="870" y="800.3" />
+              <mxPoint x="870.4" y="789.9" />
+              <mxPoint x="867.5" y="777.7" />
+              <mxPoint x="861.9" y="765.7" />
+              <mxPoint x="854.5" y="755.7" />
+              <mxPoint x="846" y="749.9" />
+              <mxPoint x="834.7" y="748.6" />
+              <mxPoint x="820.2" y="750.7" />
+              <mxPoint x="804.9" y="755.2" />
+              <mxPoint x="791.3" y="761.5" />
+              <mxPoint x="782" y="768.8" />
+              <mxPoint x="777" y="778.1" />
+              <mxPoint x="774.7" y="789.8" />
+              <mxPoint x="774.9" y="802.6" />
+              <mxPoint x="777.4" y="815" />
+              <mxPoint x="782" y="825.5" />
+              <mxPoint x="788.7" y="834.1" />
+              <mxPoint x="797.7" y="841.9" />
+              <mxPoint x="808.9" y="848.7" />
+              <mxPoint x="822.3" y="854.8" />
+              <mxPoint x="838" y="860.1" />
+              <mxPoint x="857.8" y="865.5" />
+              <mxPoint x="881.8" y="870.7" />
+              <mxPoint x="907.1" y="874.8" />
+              <mxPoint x="930.8" y="876.9" />
+              <mxPoint x="950" y="875.9" />
+              <mxPoint x="963.8" y="871.8" />
+              <mxPoint x="974.2" y="865.3" />
+              <mxPoint x="982.4" y="856.4" />
+              <mxPoint x="989.9" y="845.2" />
+              <mxPoint x="998" y="831.8" />
+              <mxPoint x="1006.5" y="815.4" />
+              <mxPoint x="1014.6" y="795.9" />
+              <mxPoint x="1022.4" y="774.5" />
+              <mxPoint x="1030.1" y="752.5" />
+              <mxPoint x="1038" y="731" />
+              <mxPoint x="1046" y="709.6" />
+              <mxPoint x="1054" y="687.4" />
+              <mxPoint x="1062" y="665.2" />
+              <mxPoint x="1070" y="643.8" />
+              <mxPoint x="1078" y="623.9" />
+              <mxPoint x="1086" y="605.4" />
+              <mxPoint x="1094" y="587.8" />
+              <mxPoint x="1102" y="571.3" />
+              <mxPoint x="1110" y="556" />
+              <mxPoint x="1118" y="542" />
+              <mxPoint x="1125.9" y="528.7" />
+              <mxPoint x="1133.6" y="515.9" />
+              <mxPoint x="1141.4" y="504.8" />
+              <mxPoint x="1149.5" y="496.3" />
+              <mxPoint x="1158" y="491.6" />
+              <mxPoint x="1167.1" y="491" />
+              <mxPoint x="1176.6" y="493.8" />
+              <mxPoint x="1186.4" y="499.5" />
+              <mxPoint x="1196.3" y="507.3" />
+              <mxPoint x="1206" y="516.8" />
+              <mxPoint x="1215.9" y="529.4" />
+              <mxPoint x="1226" y="545.5" />
+              <mxPoint x="1236" y="562.9" />
+              <mxPoint x="1245.4" y="579.3" />
+              <mxPoint x="1254" y="592.4" />
+              <mxPoint x="1261.4" y="602.3" />
+              <mxPoint x="1268" y="610.6" />
+              <mxPoint x="1274" y="617" />
+              <mxPoint x="1279.9" y="621.5" />
+              <mxPoint x="1286" y="623.9" />
+              <mxPoint x="1292.1" y="624.3" />
+              <mxPoint x="1298" y="622.7" />
+              <mxPoint x="1304" y="619.1" />
+              <mxPoint x="1310.6" y="613.2" />
+              <mxPoint x="1318" y="605" />
+              <mxPoint x="1326.3" y="593.6" />
+              <mxPoint x="1335.3" y="579.1" />
+              <mxPoint x="1344.9" y="562.8" />
+              <mxPoint x="1355.1" y="545.8" />
+              <mxPoint x="1366" y="529.4" />
+              <mxPoint x="1378" y="511.6" />
+              <mxPoint x="1391.2" y="491.7" />
+              <mxPoint x="1404.8" y="472.4" />
+              <mxPoint x="1418" y="456.7" />
+              <mxPoint x="1430" y="447.5" />
+              <mxPoint x="1440.6" y="445.9" />
+              <mxPoint x="1450.4" y="450.1" />
+              <mxPoint x="1459.6" y="458.2" />
+              <mxPoint x="1468.7" y="468.5" />
+              <mxPoint x="1478" y="479" />
+              <mxPoint x="1487.9" y="491.2" />
+              <mxPoint x="1498" y="506.4" />
+              <mxPoint x="1508" y="522.4" />
+              <mxPoint x="1517.4" y="537.1" />
+              <mxPoint x="1526" y="548.3" />
+              <mxPoint x="1533.4" y="555.8" />
+              <mxPoint x="1540" y="561" />
+              <mxPoint x="1546" y="564.3" />
+              <mxPoint x="1551.9" y="566.2" />
+              <mxPoint x="1558" y="567.2" />
+              <mxPoint x="1563.9" y="567.4" />
+              <mxPoint x="1569.3" y="566.5" />
+              <mxPoint x="1574.9" y="564.3" />
+              <mxPoint x="1581.6" y="560.4" />
+              <mxPoint x="1590" y="554.6" />
+              <mxPoint x="1600.8" y="545.8" />
+              <mxPoint x="1613.3" y="534.2" />
+              <mxPoint x="1626.9" y="521.3" />
+              <mxPoint x="1640.7" y="508.7" />
+              <mxPoint x="1654" y="497.9" />
+              <mxPoint x="1667.8" y="488.5" />
+              <mxPoint x="1682.7" y="479.6" />
+              <mxPoint x="1697" y="471.6" />
+              <mxPoint x="1709.3" y="464.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j38" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=3;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1752" y="458.1" as="sourcePoint" />
+            <mxPoint x="1752" y="338.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j39" value="v1.0" style="shape=mxgraph.basic.flag;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFD43B;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=19;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1752" y="338.1" width="72" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="j40" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#7A7A7A;rounded=0;dashed=1;endArrow=classic;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1762" y="472.1" as="sourcePoint" />
+            <mxPoint x="1872" y="448.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j41" value="v1.1&lt;br&gt;v2.0 &amp;hellip;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=19;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1857" y="408.1" width="110" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="j42" value="&lt;i&gt;Thanks to versioning, there&#39;s always a next release.&lt;/i&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1712" y="498.1" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="j43" value="&lt;i&gt;Mount Na&amp;iuml;vet&amp;eacute;&lt;/i&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=19;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="286" y="387.6" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="j44" value="&lt;i&gt;Valley of Underspecification&lt;/i&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=19;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="536" y="891.4" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j45" value="&lt;i&gt;going in circles &amp;#8635;&lt;/i&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#7A7A7A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="740" y="688" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j46" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="420.9" as="sourcePoint" />
+            <mxPoint x="190" y="388.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j47" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="420.9" as="sourcePoint" />
+            <mxPoint x="178" y="456.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j48" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="420.9" as="sourcePoint" />
+            <mxPoint x="202" y="456.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j49" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="394.9" as="sourcePoint" />
+            <mxPoint x="168" y="360.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="176" y="378.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j50" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="394.9" as="sourcePoint" />
+            <mxPoint x="212" y="360.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="204" y="378.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j51" value="^O^" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="175" y="357.9" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j52" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=88.3;" parent="1" vertex="1">
+          <mxGeometry x="143" y="292.5" width="99" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j53" value="Formalize a theory? Piece of cake &amp;ndash; it&#39;s all in the paper already!" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="115" y="197.5" width="209" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="j54" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="329.6" as="sourcePoint" />
+            <mxPoint x="431" y="297.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j55" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="329.6" as="sourcePoint" />
+            <mxPoint x="419" y="365.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j56" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="329.6" as="sourcePoint" />
+            <mxPoint x="443" y="365.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j57" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="303.6" as="sourcePoint" />
+            <mxPoint x="401" y="273.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="415" y="289.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j58" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="431" y="303.6" as="sourcePoint" />
+            <mxPoint x="435" y="327.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="445" y="313.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j59" value="^‿^" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="416" y="266.6" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j60" value="VAST&lt;br&gt;v0.1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=1.5;fillColor=#E7F5FF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=12;fontStyle=1;rotation=8.0;" parent="1" vertex="1">
+          <mxGeometry x="351" y="236" width="62" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="j61" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=151.6;" parent="1" vertex="1">
+          <mxGeometry x="439.2" y="227" width="86.8" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j62" value="Boxes, arrows &amp;ndash; done! Oh, that&#39;s &lt;b&gt;easier than I expected!&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="420" y="140" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="j63" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="556.4" as="sourcePoint" />
+            <mxPoint x="598" y="524.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j64" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="556.4" as="sourcePoint" />
+            <mxPoint x="586" y="592.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j65" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="556.4" as="sourcePoint" />
+            <mxPoint x="610" y="592.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j66" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="530.4" as="sourcePoint" />
+            <mxPoint x="611" y="502.4" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="618" y="524.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j67" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="530.4" as="sourcePoint" />
+            <mxPoint x="582" y="560.4" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="586" y="544.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j68" value="o_O" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="583" y="493.4" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j69" value="?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=28;fontColor=#1A1A1A;align=center;verticalAlign=middle;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="552" y="464.4" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j70" value="?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=22;fontColor=#1A1A1A;align=center;verticalAlign=middle;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="616" y="450.4" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j71" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=128.2;" parent="1" vertex="1">
+          <mxGeometry x="582.3" y="422.2" width="155.8" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j72" value="Wait... &amp;quot;A increases B&amp;quot; &amp;ndash; linearly? Exponentially? By how much?! &lt;b&gt;The paper doesn&#39;t say.&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="585" y="270" width="320" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="j73" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662" y="669.8" as="sourcePoint" />
+            <mxPoint x="662" y="637.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j74" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662" y="669.8" as="sourcePoint" />
+            <mxPoint x="650" y="705.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j75" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662" y="669.8" as="sourcePoint" />
+            <mxPoint x="674" y="705.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j76" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662" y="643.8" as="sourcePoint" />
+            <mxPoint x="669" y="623.8" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="680" y="645.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j77" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="662" y="643.8" as="sourcePoint" />
+            <mxPoint x="646" y="673.8" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="650" y="657.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j78" value="x_x" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="645" y="608.8" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j79" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=-4.8;" parent="1" vertex="1">
+          <mxGeometry x="535.9" y="615.3" width="108.3" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j80" value="Page 3: A causes B.&lt;br&gt;Page 9: B causes A.&lt;br&gt;Page 14: &amp;quot;It depends.&amp;quot;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="230" y="590" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="j81" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="768" y="823.5" as="sourcePoint" />
+            <mxPoint x="776" y="791.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j82" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="768" y="823.5" as="sourcePoint" />
+            <mxPoint x="796" y="827.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="790" y="807.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j83" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="775" y="796.5" as="sourcePoint" />
+            <mxPoint x="792" y="811.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j84" value="T_T" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="768" y="762.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j85" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=-4.8;" parent="1" vertex="1">
+          <mxGeometry x="575.7" y="772.5" width="191.6" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j86" value="Week three of discussing the &lt;b&gt;same arrow&lt;/b&gt;. We&#39;re going nowhere." style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="230" y="760" width="360" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="j87" value="" style="shape=mxgraph.basic.8_point_star;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFE066;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="878" y="735.9" width="144" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="j88" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="839.9" as="sourcePoint" />
+            <mxPoint x="950" y="807.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j89" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="839.9" as="sourcePoint" />
+            <mxPoint x="930" y="875.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j90" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="839.9" as="sourcePoint" />
+            <mxPoint x="970" y="875.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j91" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="813.9" as="sourcePoint" />
+            <mxPoint x="924" y="777.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="930" y="801.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j92" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950" y="813.9" as="sourcePoint" />
+            <mxPoint x="976" y="777.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="970" y="801.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j93" value="ò_ó" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="935" y="776.9" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j94" value="&amp;#9986;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=30;fontColor=#1A1A1A;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="968" y="739.9" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j95" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=63.8;" parent="1" vertex="1">
+          <mxGeometry x="824.6" y="688.7" width="165.5" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j96" value="&lt;font color=&#39;#D6336C&#39; style=&#39;font-size:22px&#39;&gt;&lt;b&gt;OWN THE THEORY!&lt;/b&gt;&lt;/font&gt;&lt;br&gt;The original authors won&#39;t come to rescue us. &lt;b&gt;We decide now&lt;/b&gt; &amp;ndash; and document why." style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="670" y="490" width="340" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="j97" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1054" y="644.6" as="sourcePoint" />
+            <mxPoint x="1054" y="612.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j98" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1054" y="644.6" as="sourcePoint" />
+            <mxPoint x="1070" y="670.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1060" y="662.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j99" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1054" y="644.6" as="sourcePoint" />
+            <mxPoint x="1042" y="680.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j100" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1054" y="618.6" as="sourcePoint" />
+            <mxPoint x="1080" y="618.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1070" y="626.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j101" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1054" y="618.6" as="sourcePoint" />
+            <mxPoint x="1032" y="642.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1040" y="630.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j102" value="^‿^" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1039" y="581.6" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j103" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=75.0;" parent="1" vertex="1">
+          <mxGeometry x="965.8" y="503" width="133.7" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j104" value="Logistic function, free parameter, assumption written down. &lt;b&gt;Next arrow!&lt;/b&gt;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="905" y="305" width="185" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="j105" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="455.6" as="sourcePoint" />
+            <mxPoint x="1158" y="423.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j106" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="455.6" as="sourcePoint" />
+            <mxPoint x="1146" y="491.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j107" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="455.6" as="sourcePoint" />
+            <mxPoint x="1170" y="491.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j108" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="429.6" as="sourcePoint" />
+            <mxPoint x="1136" y="395.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1144" y="413.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j109" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1158" y="429.6" as="sourcePoint" />
+            <mxPoint x="1180" y="395.6" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1172" y="413.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j110" value="★‿★" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1143" y="392.6" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j111" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=59.8;" parent="1" vertex="1">
+          <mxGeometry x="1046.2" y="315.7" width="140.8" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j112" value="Our &lt;b&gt;psi()&lt;/b&gt; function runs!" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="965" y="200" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="j113" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="587.9" as="sourcePoint" />
+            <mxPoint x="1286" y="555.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j114" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="587.9" as="sourcePoint" />
+            <mxPoint x="1274" y="623.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j115" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="587.9" as="sourcePoint" />
+            <mxPoint x="1298" y="623.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j116" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="561.9" as="sourcePoint" />
+            <mxPoint x="1293" y="541.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1304" y="563.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j117" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1286" y="561.9" as="sourcePoint" />
+            <mxPoint x="1270" y="591.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1274" y="575.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j118" value="&gt;_&lt;" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1269" y="526.9" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j119" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=93.3;" parent="1" vertex="1">
+          <mxGeometry x="1244" y="470.5" width="85" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j120" value="...and predicts a helping probability of &lt;b&gt;&amp;minus;340&amp;nbsp;%&lt;/b&gt;." style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="305" width="205" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="j121" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=1.5;strokeColor=#7A7A7A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1416" y="445.5" as="sourcePoint" />
+            <mxPoint x="1416" y="455.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j122" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=1.5;strokeColor=#7A7A7A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="445.5" as="sourcePoint" />
+            <mxPoint x="1430" y="455.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j123" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=1.5;strokeColor=#7A7A7A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1444" y="445.5" as="sourcePoint" />
+            <mxPoint x="1444" y="455.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j124" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="397.5" as="sourcePoint" />
+            <mxPoint x="1430" y="365.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j125" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="397.5" as="sourcePoint" />
+            <mxPoint x="1422" y="433.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1416" y="417.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j126" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="397.5" as="sourcePoint" />
+            <mxPoint x="1438" y="433.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1444" y="417.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j127" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="371.5" as="sourcePoint" />
+            <mxPoint x="1410" y="335.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1412" y="355.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j128" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="371.5" as="sourcePoint" />
+            <mxPoint x="1450" y="335.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1448" y="355.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j129" value="^O^" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1415" y="334.5" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j130" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=57.0;" parent="1" vertex="1">
+          <mxGeometry x="1316.4" y="256.9" width="147" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j131" value="It &lt;b&gt;reproduces the phenomenon!&lt;/b&gt; Science works! &amp;#127881;" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="120" width="290" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="j132" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="531.2" as="sourcePoint" />
+            <mxPoint x="1558" y="499.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j133" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="531.2" as="sourcePoint" />
+            <mxPoint x="1546" y="567.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j134" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="531.2" as="sourcePoint" />
+            <mxPoint x="1570" y="567.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j135" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="505.2" as="sourcePoint" />
+            <mxPoint x="1571" y="477.2" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1578" y="499.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j136" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1558" y="505.2" as="sourcePoint" />
+            <mxPoint x="1542" y="535.2" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1546" y="519.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j137" value="o_o" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1543" y="468.2" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j138" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=96.3;" parent="1" vertex="1">
+          <mxGeometry x="1541.4" y="431.1" width="46.4" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j139" value="Simulation: to detect it, we&#39;d need &lt;b&gt;N&amp;nbsp;=&amp;nbsp;9,000&lt;/b&gt;. Hmm. That&#39;s a finding, too!" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="1475" y="265" width="200" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="j140" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="424.1" as="sourcePoint" />
+            <mxPoint x="1718" y="392.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j141" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="424.1" as="sourcePoint" />
+            <mxPoint x="1706" y="460.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j142" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="424.1" as="sourcePoint" />
+            <mxPoint x="1730" y="460.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j143" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="398.1" as="sourcePoint" />
+            <mxPoint x="1688" y="390.1" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1700" y="410.1" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j144" value="" style="endArrow=none;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2.0;strokeColor=#1A1A1A;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1718" y="398.1" as="sourcePoint" />
+            <mxPoint x="1748" y="390.1" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1736" y="410.1" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j145" value="•‿•" style="ellipse;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontSize=11;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1703" y="361.1" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j146" value="" style="triangle;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;rotation=106.8;" parent="1" vertex="1">
+          <mxGeometry x="1680.7" y="286.8" width="121.7" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="j147" value="Is it ready? No. Will it &lt;i&gt;ever&lt;/i&gt; be? Probably not. Is it &lt;b&gt;ready enough&lt;/b&gt;? Yes &amp;ndash; I &lt;b&gt;decide&lt;/b&gt; that. &lt;i&gt;git tag v1.0&lt;/i&gt; &amp;rarr; publish!" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;strokeWidth=2;strokeColor=#1A1A1A;fillColor=#FFFFFF;fillStyle=solid;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=17;fontColor=#1A1A1A;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="1600" y="90" width="360" height="165" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

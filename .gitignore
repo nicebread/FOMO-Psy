@@ -15,3 +15,7 @@ _test
 CREDENTIALS.md
 
 **/*.quarto_ipynb
+
+# draw.io backup and temp files
+*.drawio.bkp
+*.drawio.dtmp

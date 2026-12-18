@@ -1,18 +1,6 @@
-## MathModeling Step 6:
+## IT-Tools:
 
-Return a data.frame that can be cbind'ed to the original df. (Instead of list)
-
-
-
-## Transferrable Skills
-
-Will you ever formalize a psych theory after writing your report?
-Probably not.
-
-So what is the value of what you learned?
-
-- You learned a general problem solving skill: Clear, systematic thinking about an initially vague problem, up to a point where you made it 100% explicit and actionable.
-- You learned technical skills: Git, versioning, proper file management, documentation.
+Add (Hard) Fork figure; connect to BDFL slide
 
 ## Falisifcation?
 
@@ -75,13 +63,6 @@ It is OK to postulate an (empirically confirmed) functional form (algorithmic ex
 
 Also watch out for non-linear relationships: Then the strength of an effect (if you pick two specific points for the manipulation) differs depending on the location on the metric independent variable). See Bless & ?: Nature Review: linearity
 
-## Evaluation / Feedback:
-
-Aaron Hinweis:
-
-- die Unplausibilität von linearen Annahmen sieht man sehr deutlich, wenn man über die Zeit simuliert: Dann sollten laut der Modelle irgendwelche Leute explodieren.
-
-
 
 ## Evaluation des Modelloutputs
 
@@ -90,7 +71,7 @@ From Kohrt preprint:
 
 ## Sitzungsaufteilung:
 
-Wir hätten 1 Sitzung mehr für die eigene Theorie gebraucht.
+2025: Wir hätten 1 Sitzung mehr für die eigene Theorie gebraucht.
 
 
 
@@ -189,3 +170,8 @@ Eiko Fried: https://www.tandfonline.com/doi/full/10.1080/1047840X.2020.1854011
 - Nicht in der Tiefe für alle - abgespeckte Version. Vertiefung dann im 5. Semester für die Nerds
 - Bei den DAGs in Stat 2: VAST als Variante bringen.
 - Oder im Master bei den DAGs bringen?
+
+
+## Neue Literatur
+
+Book: Theory and Model Building in Psychology https://books.google.de/books?hl=en&lr=lang_en&id=k9H8EQAAQBAJ&oi=fnd&pg=PR7&ots=dAU3ujy1zs&sig=U6TS7BQL3NJeS9CdsPdIkaPKiVA#v=onepage&q&f=false

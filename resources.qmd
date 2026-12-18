@@ -1,12 +1,14 @@
 ---
-title: "Thinking Tools for building theories"
+title: "Resources"
 from: markdown+emoji
 ---
 
-The following tools can help to build a model collaboratively.
-They are ordered in increasing complexity and versatility:
+A collection of tools, readings, and examples that are useful beyond the individual sessions.
 
-<hr><hr>
+# Thinking tools for building theories
+
+The following tools can help to build a model collaboratively.
+They are ordered in increasing complexity and versatility.
 
 ## Participatory System Mapper (PRSM)
 
@@ -21,22 +23,16 @@ The [Participatory System Mapper (PRSM)](https://www.prsm.uk) is a free, open-so
 {{< fa code-fork >}}  ✅
 This format is trackable in git. You can export the graph in two text file representations (`.gv` and `.gml` files). Both are relatively well human-readable.
 
-<hr><hr>
-
 ## Draw.io
 
-https://app.diagrams.net
+[Draw.io](https://app.diagrams.net) is the tool we use in this course for drawing VAST displays. A template is available here: [Bystander-template.drawio](bystander_effect/Bystander-template.drawio).
 
 **Pro**: No login needed. Open Source.
 
 **Con**: Needs Google Drive for collaborative editing.
 
-:nerd_face: :arrow_forward: TODO.
-
 {{< fa code-fork >}}  ✅
-This format is trackable in git. You can export the graph as `.xml` file (Datei &rarr; Exportieren als &rarr; XML...). This file is, however, not very human-readable.
-
-<hr><hr>
+This format is trackable in git. You can export the graph as `.xml` file (File &rarr; Export as &rarr; XML...). This file is, however, not very human-readable.
 
 ## Loopy
 
@@ -47,8 +43,6 @@ This format is trackable in git. You can export the graph as `.xml` file (Datei 
 {{< fa code-fork >}}  ✅
 This format is trackable in git. You can export a text file representation of the model. This is, however, not very human-readable.
 
-<hr><hr>
-
 ## Insight Maker
 
 [Insight Maker](https://insightmaker.com) is a free tool that allows to build system dynamics models and agent-based models in the browser, simulate data, and to share the models with others.
@@ -58,13 +52,42 @@ This format is trackable in git. You can export a text file representation of th
 {{< fa code-fork >}}  ❌
 This format is **not** trackable in git. I could not find a way to export the model as a text file (or any local file format).
 
-<hr><hr>
+## NetLogo
 
-## Netlogo
-
-[NetLogo]([ccl.northwestern.edu/netlogo/index.shtml](https://ccl.northwestern.edu/netlogo/)) is *the* classical tool for agent-based modeling. Being there since 1999, it has the charm of early-days internet software, but offers the most functions and flexibility. It has an open license, is still actively maintained, and is probably the best way for exploring ABMs with quick results and less frustrations. Netlogo has its own programming language, which is easy to learn. The model library gives a head-start for your own ideas.
+[NetLogo](https://ccl.northwestern.edu/netlogo/) is *the* classical tool for agent-based modeling. Being there since 1999, it has the charm of early-days internet software, but offers the most functions and flexibility. It has an open license, is still actively maintained, and is probably the best way for exploring ABMs with quick results and less frustrations. NetLogo has its own programming language, which is easy to learn. The model library gives a head-start for your own ideas.
 
 :nerd_face: :arrow_forward: [Free, self-paced online course](https://www.complexityexplorer.org/courses/84-fundamentals-of-netlogo/materials) with several short videos (total video material ~2h; in addition, one can do quizzes and "homework" that can be compared to solutions).
 
 {{< fa code-fork >}}  ✅
-This format is trackable in git. You can export a text file representation of the model as `.nlogo` files. This contains the actual code (from Netlogo's "Code" pane) on the top, followed by code describing the "Interface" and the "Info" pane (i.e., locations and properties of sliders, buttons, etc.).
+This format is trackable in git. You can export a text file representation of the model as `.nlogo` files. This contains the actual code (from NetLogo's "Code" pane) on the top, followed by code describing the "Interface" and the "Info" pane (i.e., locations and properties of sliders, buttons, etc.).
+
+# Further reading
+
+## Books
+
+- Hutmacher, F., & Wendt, A. N. (Eds.). (2026). *Theory and model building in psychology*. Springer Nature Switzerland. <https://doi.org/10.1007/978-3-032-01453-5> (PDF can be freely downloaded by LMU members)
+- Smaldino, P. E. (2023). *Modeling social behavior: Mathematical and agent-based models of social dynamics and cultural evolution*. Princeton University Press. Chapter 1, "Doing Violence to Reality", is a great introduction to why we model.
+
+## Theory building and formal modeling
+
+- Fried, E. I. (2020). Lack of theory building and testing impedes progress in the factor and network literature. *Psychological Inquiry, 31*(4), 271–288. <https://doi.org/10.1080/1047840X.2020.1854011>
+- Jonas, E., & Kording, K. P. (2017). Could a neuroscientist understand a microprocessor? *PLOS Computational Biology, 13*(1), e1005268. <https://doi.org/10.1371/journal.pcbi.1005268>. A classic on why data models alone do not give you a theory of a system.
+- Oude Maatman, F. (2021). *Psychology's theory crisis, and why formal modelling cannot solve it*. PsyArXiv. <https://doi.org/10.31234/osf.io/puqvs>
+
+## Levels of explanation (Marr)
+
+Marr's levels of analysis (computational, algorithmic, implementational) help to decide at which level a theory is formulated, and whether a construct belongs to the phenomenon or to the theory.
+
+- Short overview: [Marr's Levels of Analysis](https://wiki.qri.org/wiki/Marr%27s_Levels_of_Analysis)
+- Video: [How can we study the human mind and brain? Marr's levels of analysis](https://nancysbraintalks.mit.edu/video_page/12-how-can-we-study-human-mind-and-brain-marrs-levels-analysis/) (Nancy Kanwisher)
+- Application to theory building in psychology: <https://doi.org/10.1177/1745691620970604>
+
+## Systems thinking
+
+- Ruth Malan: [Advent(ure) in System Seeing](https://www.ruthmalan.com/Advent.html)
+
+# Examples of formal models in psychology
+
+This section needs ot be expanded ...
+
+- Callaway, F., Hardy, M., & Griffiths, T. L. (2023). Optimal nudging for cognitively bounded agents: A framework for modeling, predicting, and controlling the effects of choice architectures. *Psychological Review*. <https://doi.org/10.1037/rev0000445>

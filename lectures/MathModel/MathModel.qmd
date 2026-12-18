@@ -844,9 +844,9 @@ psi <- function(a, b) {
   y <- get_y(x)
   o <- get_o(y)
 
-  # return all relevant outputs as a list
+  # return all relevant outputs as a data frame
   # (e.g, the final output o, but also intermediate output y)
-  return(list(
+  return(data.frame(
     y = y,
     o = o
   ))
@@ -1117,12 +1117,15 @@ Once all input variables have been simulated, submit them to your model function
 #| eval: false
 #| results: hide
 
-# psi() is the model function that takes 
-# all input parameters and returns the 
-# simulated output
+# psi() is the model function that takes
+# all input parameters and returns a data
+# frame with the simulated output(s)
+# (one row per participant)
+sim <- psi(df$valence, df$speed,
+           df$age, df$extra)
 
-df$y <- psi(df$valence, df$speed, 
-            df$age, df$extra)
+# add output columns to the design matrix
+df <- cbind(df, sim)
 ```
 :::
 
@@ -1135,7 +1138,9 @@ print(df)
 :::
 ::::
 
-This only works if the `psi()` function can handle vectors as input (i.e., you can submit the entire data frame of input variables to the function).
+::: {.smaller}
+This only works if the `psi()` function can handle vectors as input (i.e., you can submit the entire data frame of input variables to the function). Because `psi()` returns a data frame with one row per input row, the result can directly be `cbind`-ed to the original `df`.
+:::
 
 
 ## Step 6: Simulate a full data set
@@ -1194,8 +1199,8 @@ Add additional (summative) error variance to output variable:
 #| results: hide
 
 # deterministic model output
-df$y <- psi(df$valence, df$speed, 
-            df$age, df$extra)
+df <- cbind(df, psi(df$valence, df$speed,
+                    df$age, df$extra))
 
 # Add additional noise to observed variable.
 # The SD of the normal distribution

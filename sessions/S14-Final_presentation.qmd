@@ -6,10 +6,11 @@ description: The groups present their work
 
 # Overview
 
-| Topic                                            | Duration              | Notes |
-| ------------------------------------------------ | --------------------- | ----- |
-| Groups finalize models, plan their presentations | 60                    |       |
-| Group presentations                              | 25 min each (125 min) |       |
+| Topic                                            | Duration             | Notes |
+| ------------------------------------------------ | -------------------- | ----- |
+| Groups finalize models, plan their presentations | 60                   |       |
+| Group presentations                              | 30 min each (90 min) |       |
+| Reflection & group exercise: Transferable skills | 45                   |       |
 : {.striped}
 
 
@@ -30,4 +31,36 @@ Important: I do not expect that you already finished every step!
 - Afterward, I will provide the final information on the term paper, and we will discuss the evaluation.
 
 This time, we will need a bit longer — expect to finish around 12:30 (or possibly a bit later). We will, of course, include breaks.
+
+
+## Transferable skills
+
+Will you ever formalize a psychological theory again after you hand in your report?
+Honestly, most of you probably won't.
+
+So what was the point?
+
+Look at the path you took this semester. You started with a verbal theory: a few papers, some appealing ideas, and many words that seemed clear until you tried to pin them down. Step by step, you turned this into something explicit. You defined the scope. You checked whether the phenomenon is robust enough to be worth explaining. You wrote a working definition for every construct in the Element Table and drew every assumed relationship in the VAST display. Then you made each relationship a function with a range of values and parameters. In the end, you had an `R` function that *produces* the phenomenon, or fails to produce it. Along the way, you probably found that the theory was silent or ambiguous at many points. You had to make decisions and note them down, and these gaps were findings in their own right.
+
+This is a general problem-solving skill, and it has little to do with psychological theories. It means taking a vague problem and thinking about it clearly and systematically until it is fully explicit and actionable. You keep asking "What exactly do you mean by that?" and "What follows from this?" until no hidden assumptions are left. The same skill helps you when you design a study, write a thesis, plan a therapy, make an organizational change, write a product specification, or simply wonder why two people in a meeting talk past each other. In many of these situations, the most valuable step is to notice *that* something is underspecified. You have now practiced this many times.
+
+You also learned some very practical technical skills: version control with Git, meaningful commits and releases, clean and self-contained project folders, documenting code with roxygen, citation files, and FAIR principles. These skills don't depend on any theory. They will make your future work (a master's thesis, a lab job, any data project) more reproducible and easier to share. And your future self, trying to understand what they did six months ago, will thank you.
+
+
+### Group exercise: Where else does this apply? (25 min.)
+
+Work in your project groups.
+
+1. **Collect your moves (5 min.)**: List the 5–8 most important *thinking moves* you made during your formalization. Describe each one as a general move, not a specific step. For example, do not write "We filled in the Element Table". Write "We forced ourselves to give every key term a single, written definition". Other examples: "narrowing the scope", "checking whether the thing to be explained actually exists", "turning 'more X leads to more Y' into a concrete function", "making implicit decisions explicit and documenting them".
+2. **Transfer (15 min.)**: Choose **one** problem from outside formal modeling. It can be one from the list below or one of your own, ideally a problem one of you will actually face:
+    - planning your master's thesis
+    - designing a new intervention or training program
+    - a team at work that can't agree on what "success" means for a project
+    - a policy proposal (e.g., "Social media causes depression in teenagers, so we should ban it for under-16s")
+    - a personal decision (e.g., choosing a job or a city)
+
+    Apply at least three of your moves to this problem. What would the "Element Table", the "scope", or the "Relationship Table" look like here? Which vague terms or hidden assumptions do you find? Where would the problem become "100% explicit and actionable"?
+3. **Tools check (5 min.)**: Which of the technical skills (Git, versioning, file structure, documentation, CITATION.cff, …) will you actually use again? Choose one concrete situation in the next year where you will use it. Choose one skill you would *not* use again, and say why not.
+
+Each group then shares their best transfer example in 3 minutes.
 

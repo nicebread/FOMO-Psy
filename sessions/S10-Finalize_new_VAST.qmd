@@ -9,7 +9,7 @@ description: The groups finalize their VAST and present it to the class.
 | Topic               | Duration  | Notes |
 | ------------------- | --------- | ----- |
 | Finalize the VAST   | 90        |       |
-| Group presentations | 4x 20 min |       |
+| Group presentations | 3x 35 min |       |
 |                     |           |       |
 : {.striped}
 

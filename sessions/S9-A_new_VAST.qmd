@@ -30,14 +30,15 @@ Each group should set up their technical infrastructure - from now on, you start
 5. Link the Google doc in the README of the repository. Link the repository in the Google doc.
 6. Prepare the folder structure
    1. Create your `CITATION.cff` file with the [cffinit tool](https://citation-file-format.github.io/cff-initializer-javascript/#/), assign your first version number (presumably: `0.1.0`).
+   2. When asked to "Add Identifiers" (e.g. doi): Skip that - we have no doi yet.
 
 
 ## Homework 1
 
-- Finalize [Formalization Steps](/formalization_steps.qmd) 3 - 6
+- Finalize [Formalization Steps](/formalization_steps.qmd) 2 - 6. Goal is to have a VAST.
 - Assign a new semantic version number.
 - Push everything in your repo
-- Follow coding best practices. See for example [Readable, Reliable, Reusable: A Guide to Clean R Code](https://jacciz.github.io/portfolio/projects/clean_code.html)
+- (optional) Follow coding best practices. See for example [Readable, Reliable, Reusable: A Guide to Clean R Code](https://jacciz.github.io/portfolio/projects/clean_code.html)
 
 ## Homework 2
 

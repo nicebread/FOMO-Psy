@@ -4687,7 +4687,7 @@
     "href": "sessions/S10-Finalize_new_VAST.html",
     "title": "Session 10 - Finalize & present VAST",
     "section": "",
-    "text": "Overview\n\n\n\nTopic\nDuration\nNotes\n\n\n\n\nFinalize the VAST\n90\n\n\n\nGroup presentations\n3x 35 min\n\n\n\n\n\n\n\n\n\n\n\nMerry Christmas! 🎄"
+    "text": "Topic\nDuration\nNotes\n\n\n\n\nFinalize the VAST\n90\n\n\n\nGroup presentations\n3x 35 min"
   },
   {
     "objectID": "sessions/S12-Work.html",
@@ -4967,7 +4967,7 @@
     "href": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks",
     "title": "Tools for Digital Theory Objects",
     "section": "Forks and Hard Forks",
-    "text": "Forks and Hard Forks\nTODO: Show picture"
+    "text": "Forks and Hard Forks\nThe technical side"
   },
   {
     "objectID": "lectures/it-tools/it-tools.slide.html#maintainers",
@@ -4988,14 +4988,14 @@
     "href": "lectures/it-tools/it-tools.slide.html#theory-maintainers",
     "title": "Tools for Digital Theory Objects",
     "section": "Theory Maintainers",
-    "text": "Theory Maintainers\nBenevolent Dictators for Life? (BDFL)\nGuido van Rossum : Python = Linus Torvalds : Linux = Theory maintainer : Theory Object\n\n\n\n\n\n\nNote\n\n\nBenevolent dictator for life (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders who retain the final say in disputes or arguments within the community.\n\n\n\n\nhttps://en.wikipedia.org/wiki/Benevolent_dictator_for_life"
+    "text": "Theory Maintainers\nBenevolent Dictators for Life? (BDFL)\nGuido van Rossum : Python = Linus Torvalds : Linux = Theory maintainer : Theory Object?\nWrite access is power: Whoever maintains the repository decides what the theory says. This role should be made explicit.\nQuestion: Is the “Benevolent Dictators for Life” a good metaphor for a theory maintainer (descriptively)? And is it also a functional model?\n\n\n\n\n\n\nNote\n\n\nBenevolent dictator for life (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders who retain the final say in disputes or arguments within the community.\n\n\n\n\nhttps://en.wikipedia.org/wiki/Benevolent_dictator_for_life"
   },
   {
     "objectID": "lectures/it-tools/it-tools.slide.html#transient-diversity",
     "href": "lectures/it-tools/it-tools.slide.html#transient-diversity",
     "title": "Tools for Digital Theory Objects",
     "section": "Transient diversity",
-    "text": "Transient diversity\nFor optimal progress, an academic system probably needs “transient diversity” (Zollman, 2010):\n\nWe need variation - forks of theories?\nBut we also need consensus: Who organizes that?\n\n\n\nZollman, K. J. S. (2010). The epistemic benefit of transient diversity. Erkenntnis, 72(1), 17–35. https://doi.org/10.1007/s10670-009-9194-6"
+    "text": "Transient diversity\nFor optimal progress, an academic system probably needs “transient diversity” (Zollman, 2010):\n\nWe need variation - forks of theories?\nBut we also need consensus: Who organizes the consensus-building process?\n\n\n\nZollman, K. J. S. (2010). The epistemic benefit of transient diversity. Erkenntnis, 72(1), 17–35. https://doi.org/10.1007/s10670-009-9194-6"
   },
   {
     "objectID": "lectures/it-tools/it-tools.slide.html#practical-merging-branches",
@@ -5107,21 +5107,21 @@
     "href": "lectures/it-tools/it-tools.html#forks-and-hard-forks",
     "title": "Tools for Digital Theory Objects",
     "section": "Forks and Hard Forks",
-    "text": "Forks and Hard Forks\nTODO: Show picture"
+    "text": "Forks and Hard Forks\n\nThe technical side"
   },
   {
     "objectID": "lectures/it-tools/it-tools.html#theory-maintainers",
     "href": "lectures/it-tools/it-tools.html#theory-maintainers",
     "title": "Tools for Digital Theory Objects",
     "section": "Theory Maintainers",
-    "text": "Theory Maintainers\n\nBenevolent Dictators for Life? (BDFL)\nGuido van Rossum : Python = Linus Torvalds : Linux = Theory maintainer : Theory Object\n\n\n\n\n\n\nNote\n\n\n\nBenevolent dictator for life (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders who retain the final say in disputes or arguments within the community.\n\n\n\nhttps://en.wikipedia.org/wiki/Benevolent_dictator_for_life"
+    "text": "Theory Maintainers\n\nBenevolent Dictators for Life? (BDFL)\nGuido van Rossum : Python = Linus Torvalds : Linux = Theory maintainer : Theory Object?\nWrite access is power: Whoever maintains the repository decides what the theory says. This role should be made explicit.\nQuestion: Is the “Benevolent Dictators for Life” a good metaphor for a theory maintainer (descriptively)? And is it also a functional model?\n\n\n\n\n\n\nNote\n\n\n\nBenevolent dictator for life (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders who retain the final say in disputes or arguments within the community.\n\n\n\nhttps://en.wikipedia.org/wiki/Benevolent_dictator_for_life"
   },
   {
     "objectID": "lectures/it-tools/it-tools.html#transient-diversity",
     "href": "lectures/it-tools/it-tools.html#transient-diversity",
     "title": "Tools for Digital Theory Objects",
     "section": "Transient diversity",
-    "text": "Transient diversity\nFor optimal progress, an academic system probably needs “transient diversity” (Zollman, 2010):\n\nWe need variation - forks of theories?\nBut we also need consensus: Who organizes that?\n\n\n\nZollman, K. J. S. (2010). The epistemic benefit of transient diversity. Erkenntnis, 72(1), 17–35. https://doi.org/10.1007/s10670-009-9194-6"
+    "text": "Transient diversity\nFor optimal progress, an academic system probably needs “transient diversity” (Zollman, 2010):\n\nWe need variation - forks of theories?\nBut we also need consensus: Who organizes the consensus-building process?\n\n\n\nZollman, K. J. S. (2010). The epistemic benefit of transient diversity. Erkenntnis, 72(1), 17–35. https://doi.org/10.1007/s10670-009-9194-6"
   },
   {
     "objectID": "lectures/it-tools/it-tools.html#practical-merging-branches",
@@ -5129,5 +5129,82 @@
     "title": "Tools for Digital Theory Objects",
     "section": "Practical: Merging branches",
     "text": "Practical: Merging branches\n\n… in the terminal\nMerge a dev branch back into main:\n\nSwitch to the main branch:\n\ngit checkout main\n\nMerge the dev branch into main; provide a short message:\n\ngit merge dev -m \"Merge dev into main\"\n(i.e., being in main you pull the changes from dev, not the other way round)\n\n🙏 Pray that no merge conflicts occur. (Hint: If nothing changed on main since you created the dev branch, there will be no conflicts.)"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-1",
+    "href": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-1",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\nThe technical side"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.slide.html#forks-of-theories-the-social-process",
+    "href": "lectures/it-tools/it-tools.slide.html#forks-of-theories-the-social-process",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks of Theories: The Social Process",
+    "text": "Forks of Theories: The Social Process\nOpen questions\n\n\nCredit: Does a merged pull request make you a co-author of the theory (and of its CITATION.cff)? How should this count in hiring and promotion?\nLegitimacy: Is it appropriate to fork someone else’s theory and carry it on under a new name, even with full credit? Does it matter whether the original authors are still active? Are you “allowed” to create a formalized version of an existing narrative theory?\nLicenses vs. norms: An open license (e.g., CC-BY) legally allows any fork. Are scientific norms stricter than the law?\nGatekeeping: What happens when maintainers reject well-founded changes? Do important theories need explicit governance, such as a steering committee instead of a single “owner”?\nDiversity vs. fragmentation: Hard forks create variation, which is useful (→ transient diversity). Which mechanisms bring competing forks back together, e.g., joint critical tests or adversarial collaborations?"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-2",
+    "href": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-2",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\n… applied to theories\n\nFork: Anyone can copy a theory repository and develop changes in it, for example a new moderator or a sharper prediction.\n\nChanges are offered back via a pull request.\nPeople with write access to the original theory repository (the maintainers) decide what gets merged into “the” theory.\nGoal: collaboration. The theory improves, and there is still one theory."
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-3",
+    "href": "lectures/it-tools/it-tools.slide.html#forks-and-hard-forks-3",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\n… applied to theories\n\nHard fork: The fork splits off permanently and becomes a competing theory.\n\nTypical reason: a disagreement about core tenets that cannot be resolved.\nIt needs its own name, its own version line (starting again from 1.0.0, or lower) and its own CITATION.cff that credits the original (e.g., with the references field) and names the new contributors.\nIn the archived metadata (e.g., on Zenodo), the link to the original is made explicit with a DataCite relation type:\n\nIsVariantFormOf: a variant of an existing theory (= hard fork)\nIsNewVersionOf: an update of the same theory (e.g., a fork with a new feature)\nIsDerivedFrom: an existing narrative theory that was formalized without substantial changes\n\nHard forks are not always final. In software, io.js split off from Node.js in 2014 and was merged back in 2015.\n\n\n\nRelation types: Van Lissa et al. (2025). To be FAIR: Theory Specification Needs an Update. Perspectives on Psychological Science. https://doi.org/10.1177/17456916251401850"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.html#forks-and-hard-forks-1",
+    "href": "lectures/it-tools/it-tools.html#forks-and-hard-forks-1",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\n\nThe technical side"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.html#forks-and-hard-forks-2",
+    "href": "lectures/it-tools/it-tools.html#forks-and-hard-forks-2",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\n\n… applied to theories\n\nFork: Anyone can copy a theory repository and develop changes in it, for example a new moderator or a sharper prediction.\n\nChanges are offered back via a pull request.\nPeople with write access to the original theory repository (the maintainers) decide what gets merged into “the” theory.\nGoal: collaboration. The theory improves, and there is still one theory."
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.html#forks-and-hard-forks-3",
+    "href": "lectures/it-tools/it-tools.html#forks-and-hard-forks-3",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks and Hard Forks",
+    "text": "Forks and Hard Forks\n\n… applied to theories\n\nHard fork: The fork splits off permanently and becomes a competing theory.\n\nTypical reason: a disagreement about core tenets that cannot be resolved.\nIt needs its own name, its own version line (starting again from 1.0.0, or lower) and its own CITATION.cff that credits the original (e.g., with the references field) and names the new contributors.\nIn the archived metadata (e.g., on Zenodo), the link to the original is made explicit with a DataCite relation type:\n\nIsVariantFormOf: a variant of an existing theory (= hard fork)\nIsNewVersionOf: an update of the same theory (e.g., after merging a fork back)\nIsDerivedFrom: an existing theory that was made FAIR without substantial changes\n\nHard forks are not always final. In software, io.js split off from Node.js in 2014 and was merged back in 2015.\n\n\n\nRelation types: Van Lissa et al. (2025). To be FAIR: Theory Specification Needs an Update. Perspectives on Psychological Science. https://doi.org/10.1177/17456916251401850"
+  },
+  {
+    "objectID": "lectures/it-tools/it-tools.html#forks-of-theories-the-social-process",
+    "href": "lectures/it-tools/it-tools.html#forks-of-theories-the-social-process",
+    "title": "Tools for Digital Theory Objects",
+    "section": "Forks of Theories: The Social Process",
+    "text": "Forks of Theories: The Social Process\n\nSome positions:\n\nA fork that changes the empirical claims should not keep the theory’s name. Otherwise “Theory X” no longer refers to a unique set of claims. Name + version number should identify exactly one theory.\nMerging back should be the default: The aim is to bring results back into one theory, not to split the field into many small variants.\n\nOpen questions:\n\nCredit: Does a merged pull request make you a co-author of the theory (and of its CITATION.cff)? How should this count in hiring and promotion?\nLegitimacy: Is it appropriate to fork someone else’s theory and carry it on under a new name, even with full credit? Does it matter whether the original authors are still active? Are you “allowed” to create a formalized version of an existing narrative theory?\nGatekeeping: What happens when maintainers reject well-founded changes? Do important theories need explicit governance, such as a steering committee instead of a single “owner”?\nLicenses vs. norms: An open license (e.g., CC-BY) legally allows any fork. Are scientific norms stricter than the law?\nDiversity vs. fragmentation: Hard forks create variation, which is useful (→ transient diversity). Which mechanisms bring competing forks back together, e.g., joint critical tests or adversarial collaborations?"
+  },
+  {
+    "objectID": "sessions/S10-Finalize_new_VAST.html#overview",
+    "href": "sessions/S10-Finalize_new_VAST.html#overview",
+    "title": "Session 10 - Finalize & present VAST",
+    "section": "",
+    "text": "Topic\nDuration\nNotes\n\n\n\n\nFinalize the VAST\n90\n\n\n\nGroup presentations\n3x 35 min"
+  },
+  {
+    "objectID": "sessions/S10-Finalize_new_VAST.html#ready-to-take-ownership-of-the-theory",
+    "href": "sessions/S10-Finalize_new_VAST.html#ready-to-take-ownership-of-the-theory",
+    "title": "Session 10 - Finalize & present VAST",
+    "section": "Ready to take ownership of the theory?",
+    "text": "Ready to take ownership of the theory?\nIf the formalization of the original model is getting too complicated (or you see too many gaps), you might switch mode now:\nMake a (hard) fork, take ownership of the next version.\nWhat does that imply?\n\nYou are free to deviate from the original text. Make simplification and changes that you consider to be sensible / useful.\nDevelopment will speed up, as you can resolve inconsistencies instead of ruminating on inconsistent original narratives.\n\nIn practice, this might lead to three different VAST displays:\n\nAn attempt to formalize the original theory. This might be overly complex, contain many “?” and gaps.\nA reduced and more precise fork of the theory.\nAn even more reduced version that directly relates to the empirical template study that is to be simulated. This can be reduced by (a) ommitting concepts that are irrelevant, or (b) keeping those concepts, but fixing their values to a plausible default value."
+  },
+  {
+    "objectID": "sessions/S10-Finalize_new_VAST.html#merry-christmas",
+    "href": "sessions/S10-Finalize_new_VAST.html#merry-christmas",
+    "title": "Session 10 - Finalize & present VAST",
+    "section": "Merry Christmas! 🎄",
+    "text": "Merry Christmas! 🎄"
   }
 ]

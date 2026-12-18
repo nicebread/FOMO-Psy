@@ -4,7 +4,7 @@ number-sections: false
 description: The groups finalize their VAST and present it to the class.
 ---
 
-# Overview
+## Overview
 
 | Topic               | Duration  | Notes |
 | ------------------- | --------- | ----- |
@@ -13,4 +13,23 @@ description: The groups finalize their VAST and present it to the class.
 |                     |           |       |
 : {.striped}
 
-# Merry Christmas! 🎄
+## Ready to take ownership of the theory?
+
+If the formalization of the original model is getting too complicated (or you see too many gaps), you might switch mode now:
+
+**Make a (hard) fork, take ownership of the next version.**
+
+What does that imply?
+
+- You are free to deviate from the original text. Make simplification and changes that you consider to be sensible / useful.
+- Development will speed up, as you can resolve inconsistencies instead of ruminating on inconsistent original narratives.
+
+In practice, this might lead to three different VAST displays:
+
+(1) An attempt to formalize the original theory. This might be overly complex, contain many "?" and gaps.
+(2) A reduced and more precise fork of the theory.
+(3) An even more reduced version that directly relates to the empirical template study that is to be simulated. This can be reduced by (a) ommitting concepts that are irrelevant, or (b) keeping those concepts, but fixing their values to a plausible default value.
+
+
+
+## Merry Christmas! 🎄

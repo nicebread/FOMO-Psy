@@ -286,44 +286,6 @@ Is every commit a new version? No, that would be very tedious, especially if you
 
 (of course [more complicated setups](https://github.com/ruhulmus/Git-Flow-Architecture) with multiple branches, e.g. feature branches, are possible).
 
-## Forks and Hard Forks
-
-- Write access: How can decide what gets incorporated into a theory repository?
-- Can a fork have the same name of the theory? Probably no
-- It's about the social process
-
-## Theory Maintainers
-### Benevolent Dictators for Life? (BDFL)
-
-Guido van Rossum : Python =
-Linus Torvalds : Linux =
-Theory maintainer : Theory Object
-
-
-- 
-
-
-::: {.callout-note}
-**Benevolent dictator for life** (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders **who retain the final say in disputes or arguments within the community**.
-:::
-
-::: footer
-<https://en.wikipedia.org/wiki/Benevolent_dictator_for_life>
-:::
-
-## Transient diversity
-
-For optimal progress, an academic system probably needs "transient diversity" (Zollman, 2010):
-
-- We need variation - forks of theories?
-- But we also need consensus: Who organizes that?
-
-![](img/transient_diversity.png)
-
-::: footer
-Zollman, K. J. S. (2010). The epistemic benefit of transient diversity. *Erkenntnis*, 72(1), 17–35. <https://doi.org/10.1007/s10670-009-9194-6>
-:::
-
 
 ## Practical: Merging branches
 ### ... in the terminal
@@ -353,6 +315,101 @@ git merge dev -m "Merge dev into main"
 * Optional: [create a DOI](https://docs.github.com/de/repositories/archiving-a-github-repository/referencing-and-citing-content) for your release, and archive it with [Zenodo](https://docs.github.com/de/repositories/archiving-a-github-repository/referencing-and-citing-content)
 * Optional: update your `CITATION.cff` file to include the new DOI
   * This is a hen/egg problem: The doi will not be in the release itself, as it is assigned only *after* the release.
+
+
+## Forks and Hard Forks
+### The technical side
+
+![](img/git-workflow-fork.png)
+
+## Forks and Hard Forks
+### The technical side
+
+![](img/git-workflow-hardfork.png)
+
+
+# The social process of theory development and maintenance
+
+## Forks and Hard Forks
+### ... applied to theories
+
+::: {.smaller}
+**Fork:** Anyone can copy a theory repository and develop changes in it, for example a new moderator or a sharper prediction.
+
+- Changes are offered back via a *pull request*.
+- People with *write access* to the original theory repository (the maintainers) decide what gets merged into "the" theory.
+- Goal: **collaboration**. The theory improves, and there is still *one* theory.
+:::
+
+## Forks and Hard Forks
+### ... applied to theories
+
+::: {.smaller}
+**Hard fork:** The fork splits off permanently and becomes a *competing theory*.
+
+- Typical reason: a disagreement about core tenets that cannot be resolved.
+- It needs its own name, its own version line (starting again from `1.0.0`, or lower) and its own `CITATION.cff` that credits the original (e.g., with the `references` field) and names the new contributors.
+- In the archived metadata (e.g., on Zenodo), the link to the original is made explicit with a DataCite relation type:
+  - `IsVariantFormOf`: a variant of an existing theory (= hard fork)
+  - `IsNewVersionOf`: an update of the same theory (e.g., a fork with a new feature)
+  - `IsDerivedFrom`: an existing narrative theory that was formalized without substantial changes
+- Hard forks are not always final. In software, io.js split off from Node.js in 2014 and was merged back in 2015.
+:::
+
+::: footer
+Relation types: Van Lissa et al. (2025). To be FAIR: Theory Specification Needs an Update. *Perspectives on Psychological Science*. [https://doi.org/10.1177/17456916251401850](https://doi.org/10.1177/17456916251401850)
+:::
+
+
+## Forks of Theories: The Social Process
+### Open questions
+
+::: {.smaller}
+- **Credit:** Does a merged pull request make you a co-author of the theory (and of its `CITATION.cff`)? How should this count in hiring and promotion?
+- **Legitimacy:** Is it appropriate to fork someone else's theory and carry it on under a new name, even with full credit? Does it matter whether the original authors are still active? Are you "allowed" to create a formalized version of an existing narrative theory?
+- **Licenses vs. norms:** An open license (e.g., CC-BY) legally allows any fork. Are scientific norms stricter than the law?
+- **Gatekeeping:** What happens when maintainers reject well-founded changes? Do important theories need explicit governance, such as a steering committee instead of a single "owner"?
+- **Diversity vs. fragmentation:** Hard forks create variation, which is useful (→ transient diversity). Which mechanisms bring competing forks back together, e.g., joint critical tests or adversarial collaborations?
+:::
+
+<!-- ## Felix's position
+
+- Forking without consent is legitimate. Open question: how to do it *well* (naming, authorship & credit, relationship to upstream repo). -->
+
+
+## Theory Maintainers
+### Benevolent Dictators for Life? (BDFL)
+
+Guido van Rossum : Python =<br>
+Linus Torvalds : Linux =<br>
+Theory maintainer : Theory Object?
+
+*Write access is power*: Whoever maintains the repository decides what the theory says. This role should be made explicit.
+
+**Question**: Is the "Benevolent Dictators for Life" a good metaphor for a theory maintainer (descriptively)? And is it also a functional model?
+
+::: {.callout-note}
+**Benevolent dictator for life** (BDFL) is a tongue-in-cheek title given to a small number of free and open-source software development leaders, typically project founders **who retain the final say in disputes or arguments within the community**.
+:::
+
+::: footer
+<https://en.wikipedia.org/wiki/Benevolent_dictator_for_life>
+:::
+
+## Transient diversity
+
+For optimal progress, an academic system probably needs "transient diversity" (Zollman, 2010):
+
+- We need variation - forks of theories?
+- But we also need consensus: Who organizes the consensus-building process?
+
+![](img/transient_diversity.png)
+
+::: footer
+Zollman, K. J. S. (2010). The epistemic benefit of transient diversity. *Erkenntnis*, 72(1), 17–35. <https://doi.org/10.1007/s10670-009-9194-6>
+:::
+
+
 
 
 # FAIR theories {background-color="#40666e"}
